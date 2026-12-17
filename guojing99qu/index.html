@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精99区_数字智造工艺中心_精密制造产业观察</title>
+<meta name="description" content="国精99区品牌官网，聚焦精密制造与数字智造工艺，提供工艺标准、项目案例、技术资讯与产业观察，助力制造企业实现高质量升级。">
+<meta name="keywords" content="国精99区,精密制造,数字智造,工艺标准,智能工厂">
+<meta property="og:title" content="国精99区_数字智造工艺中心_精密制造产业观察">
+<meta property="og:description" content="国精99区品牌官网，聚焦精密制造与数字智造工艺，提供工艺标准、项目案例、技术资讯与产业观察。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.guojing99qu.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "国精99区",
+  "url": "https://www.guojing99qu.example/",
+  "description": "国精99区是聚焦精密制造与数字智造工艺的产业品牌，提供工艺标准、项目案例与技术资讯。",
+  "foundingDate": "2016",
+  "areaServed": "中国",
+  "knowsAbout": ["精密制造", "数字智造", "智能工厂", "工艺标准"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-dark:#0a3f4a;
+  --brand-light:#1f8a9c;
+  --accent:#d9822b;
+  --accent-soft:#f6e3cc;
+  --ink:#1b2733;
+  --ink-soft:#4a5a68;
+  --line:#dbe4ea;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,60,75,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3{line-height:1.35;color:var(--brand-dark);margin:0 0 .6em;}
+h2{font-size:1.75rem;}
+h3{font-size:1.2rem;}
+p{margin:0 0 1em;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  font-weight:800;font-size:1.35rem;letter-spacing:.02em;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+nav.main{flex:1;}
+nav.main ul{display:flex;gap:.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{
+  display:block;padding:.45rem .7rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--accent-soft);color:var(--brand-dark);text-decoration:none;}
+nav.main a[aria-current="true"]{background:var(--brand);color:#fff;}
+.toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.search{
+  display:flex;align-items:center;gap:.4rem;
+}
+.search input{
+  width:11rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search button{
+  border:0;background:var(--accent);color:#fff;border-radius:999px;padding:.45rem .9rem;
+  cursor:pointer;font-size:.9rem;font-weight:600;
+}
+.search button:hover{background:#b96c1d;}
+
+/* hero */
+.hero{
+  background:linear-gradient(135deg,var(--brand-dark) 0%,var(--brand) 55%,var(--brand-light) 100%);
+  color:#eaf6f8;padding:4rem 0 3.5rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% auto;width:46vw;height:46vw;
+  background:radial-gradient(circle,rgba(217,130,43,.35),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;}
+.hero h1{color:#fff;font-size:2.5rem;margin-bottom:.5em;}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.35);
+  padding:.25rem .8rem;border-radius:999px;font-size:.85rem;letter-spacing:.08em;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.08rem;color:#d6ecef;max-width:34em;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats b{display:block;font-size:1.7rem;color:#fff;line-height:1.2;}
+.hero-stats small{color:#b7d8de;font-size:.85rem;}
+.hero-figure{position:relative;border-radius:20px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.28);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.section-head{max-width:52em;margin-bottom:1.8rem;}
+.section-head .eyebrow{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 14px 30px rgba(15,60,75,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4em;}
+.card-body p{color:var(--ink-soft);font-size:.95rem;}
+.tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);
+  background:var(--accent-soft);padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem;
+  align-self:flex-start;
+}
+.actions{display:flex;gap:.6rem;margin-top:auto;padding-top:.9rem;flex-wrap:wrap;align-items:center;}
+.btn{
+  border:1px solid var(--brand);background:#fff;color:var(--brand);border-radius:999px;
+  padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:all .2s;font-weight:600;
+}
+.btn:hover{background:var(--brand);color:#fff;}
+.btn.like.is-active{background:#e05a4f;border-color:#e05a4f;color:#fff;}
+.btn.save.is-active{background:var(--accent);border-color:var(--accent);color:#fff;}
+.btn.ghost{border-color:var(--line);color:var(--ink-soft);}
+.btn.ghost:hover{background:var(--ink-soft);color:#fff;}
+
+/* filter */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark);}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.no-result{color:var(--ink-soft);font-size:.95rem;display:none;}
+
+/* big feature */
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:calc(var(--radius) + 6px);
+  overflow:hidden;box-shadow:var(--shadow);display:grid;grid-template-columns:1fr 1fr;
+}
+.feature img{height:100%;min-height:320px;object-fit:cover;}
+.feature-body{padding:1.8rem 2rem;}
+.feature-body h3{font-size:1.5rem;}
+.feature-body p{color:var(--ink-soft);}
+.metrics{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.2rem;}
+.metrics div{background:var(--bg);border-left:3px solid var(--accent);padding:.5rem .9rem;border-radius:8px;}
+.metrics b{display:block;color:var(--brand-dark);font-size:1.25rem;}
+.metrics small{color:var(--ink-soft);}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q:hover{color:var(--accent);}
+.faq-q::after{content:"+";font-size:1.3rem;color:var(--accent);line-height:1;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+
+/* footer */
+footer.site{
+  background:var(--brand-dark);color:#c9e3e8;padding:2.8rem 0 1.6rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site h4{color:#fff;margin:0 0 .6em;font-size:1rem;}
+footer.site ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer.site li{margin-bottom:.35rem;}
+footer.site a{color:#c9e3e8;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1rem;
+  font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+/* top button */
+.totop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.totop.show{opacity:1;pointer-events:auto;}
+.totop:hover{background:var(--accent);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .feature{grid-template-columns:1fr;}
+  .feature img{min-height:220px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .search input{width:9rem;}
+}
+@media (max-width:768px){
+  h2{font-size:1.45rem;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .hero h1{font-size:1.9rem;}
+  .bar{flex-wrap:wrap;}
+  .toggle{display:block;margin-left:auto;}
+  nav.main{order:3;flex-basis:100%;display:none;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  .search{order:4;flex-basis:100%;}
+  .search input{flex:1;width:auto;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .feature-body{padding:1.3rem;}
+  section{padding:2.4rem 0;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo">国精<span>99区</span></div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌简介</a></li>
+        <li><a href="#capability">工艺能力</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#insight">产业观察</a></li>
+        <li><a href="#standard">标准体系</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search">
+      <label for="q" class="sr-only" style="position:absolute;left:-9999px;">搜索</label>
+      <input id="q" type="search" placeholder="搜索工艺 / 案例 / 资讯">
+      <button id="qBtn" type="button">搜索</button>
+    </div>
+    <button class="toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav">菜单</button>
+  </div>
+</header>
+
+<section class="hero" id="about">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker">国精99区 · 数字智造工艺中心</span>
+      <h1>国精99区：以精密制造工艺为核心的智造品牌</h1>
+      <p class="lead">国精99区深耕精密制造与数字智造十余年，围绕工艺标准、过程数据与设备协同，为制造企业提供从工艺诊断到产线升级的一体化方案，把稳定、可复现的精密制造能力交到客户手中。</p>
+      <div class="hero-stats">
+        <div><b>10+</b><small>年工艺积累</small></div>
+        <div><b>320</b><small>家合作制造企业</small></div>
+        <div><b>98.6%</b><small>首件一次合格率</small></div>
+      </div>
+      <div class="actions" style="margin-top:1.4rem;">
+        <a class="btn" href="#cases">查看项目案例</a>
+        <button class="btn ghost" id="copyLink" type="button" style="border-color:#eaf6f8;color:#eaf6f8;">复制本页链接</button>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=70" alt="国精99区数字智造工艺车间内工程师进行精密制造过程检测">
+    </figure>
+  </div>
+</section>
+
+<section id="capability">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Capability</span>
+      <h2>国精99区的四项核心工艺能力</h2>
+      <p>面向精密制造场景，国精99区把工艺经验沉淀为可复用的方法：从公差链管控到设备数据采集，再到质量追溯，形成一套可落地的数字智造能力组合。</p>
+    </div>
+    <div class="grid-3" id="capGrid">
+      <article class="card" data-tags="工艺 制造">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="国精99区精密制造产线的电路板与自动化检测设备">
+        <div class="card-body">
+          <span class="tag">工艺设计</span>
+          <h3>精密加工工艺设计</h3>
+          <p>针对薄壁件、高精度配合件等对象，国精99区通过工艺评审与加工参数库匹配，降低变形与尺寸漂移风险，缩短试制周期。</p>
+        </div>
+      </article>
+      <article class="card" data-tags="数字智造 数据">
+        <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&fit=crop&w=800&q=70" alt="国精99区智能工厂中的数据采集与设备联网场景">
+        <div class="card-body">
+          <span class="tag">数字智造</span>
+          <h3>设备数据采集与联网</h3>
+          <p>把数控设备、检测仪器与工装状态接入统一平台，实时呈现节拍、稼动率与异常停机，为精密制造过程提供可分析的原始数据。</p>
+        </div>
+      </article>
+      <article class="card" data-tags="质量 追溯">
+        <img src="https://images.unsplash.com/photo-1581093588401-fbb62a02f120?auto=format&fit=crop&w=800&q=70" alt="国精99区工程师使用测量仪器进行精密零件质量检验">
+        <div class="card-body">
+          <span class="tag">质量追溯</span>
+          <h3>全流程质量追溯</h3>
+          <p>从来料批次到工序参数、检测记录层层关联，异常发生时可在分钟内定位影响范围，让精密制造的质量责任清晰可查。</p>
+        </div>
+      </article>
+      <article class="card" data-tags="工艺 标准">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="国精99区工艺团队在会议中讨论工艺标准与改进方案">
+        <div class="card-body">
+          <span class="tag">团队协同</span>
+          <h3>工艺改进与现场辅导</h3>
+          <p>驻场工程师结合班组长经验，把改进措施写成可执行作业指引，配合培训与点检机制，让精密制造工艺真正留在产线上。</p>
+        </div>
+      </article>
+      <article class="card" data-tags="数字智造 智能工厂">
+        <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=70" alt="国精99区智能工厂中自动化产线与机械臂协同作业">
+        <div class="card-body">
+          <span class="tag">智能工厂</span>
+          <h3>产线节拍与布局优化</h3>
+          <p>依据仿真与现场实测，重新编排工序顺序与缓存策略，减少等待与搬运，帮助智能工厂在不增人力的前提下提升产出节拍。</p>
+        </div>
+      </article>
+      <article class="card" data-tags="标准 培训">
+        <img src="https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?auto=format&fit=crop&w=800&q=70" alt="国精99区技术资料与工艺标准文档的整理场景">
+        <div class="card-body">
+          <span class="tag">知识沉淀</span>
+          <h3>工艺标准与文档体系</h3>
+          <p>统一术语、参数范围与验收口径，建立面向一线可读的标准文件，让国精99区的工艺经验成为企业长期可用的知识资产。</p>
+        </div>
+      </article>
+    </div>
+    <p class="no-result" id="noResult">未找到匹配内容，换个关键词试试，例如“数字智造”“质量”“标准”。</p>
+  </div>
+</section>
+
+<section id="cases" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Cases</span>
+      <h2>精密制造项目案例：国精99区的落地实践</h2>
+      <p>以下项目均由国精99区工艺团队参与实施，覆盖精密加工、智能工厂与质量追溯等方向，展示数字智造如何转化为可衡量的产线收益。</p>
+    </div>
+    <div class="filters" id="caseFilters">
+      <button class="chip is-active" type="button" data-filter="all">全部案例</button>
+      <button class="chip" type="button" data-filter="精密制造">精密制造</button>
+      <button class="chip" type="button" data-filter="智能工厂">智能工厂</button>
+      <button class="chip" type="button" data-filter="质量追溯">质量追溯</button>
+    </div>
+    <div class="grid-2" id="caseList">
+      <article class="card" data-cat="精密制造">
+        <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=70" alt="国精99区参与改造的精密制造车间与高精度加工中心">
+        <div class="card-body">
+          <span class="tag">精密制造</span>
+          <h3>高精度配合件的工艺稳定化改造</h3>
+          <p>针对批量加工中尺寸波动偏大的问题，国精99区重新梳理夹持方式与刀具补偿策略，并结合过程抽检数据滚动修正参数。改造后首件合格率由 91.2% 提升至 98.6%，返修率明显下降。</p>
+          <div class="actions">
+            <button class="btn like" type="button" data-count="36">赞 <span class="num">36</span></button>
+            <button class="btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="智能工厂">
+        <img src="https://images.unsplash.com/photo-1581092335397-9583eb92d232?auto=format&fit=crop&w=900&q=70" alt="国精99区为合作工厂部署的智能工厂数据看板与产线">
+        <div class="card-body">
+          <span class="tag">智能工厂</span>
+          <h3>多工序产线节拍平衡与数据联网</h3>
+          <p>项目接入 42 台设备与 6 类检测仪器，搭建统一数据看板。通过工序合并与缓存位调整，产线平均节拍缩短 14%，异常停机响应时间从小时级压缩到 10 分钟以内。</p>
+          <div class="actions">
+            <button class="btn like" type="button" data-count="28">赞 <span class="num">28</span></button>
+            <button class="btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="质量追溯">
+        <img src="https://images.unsplash.com/photo-1581093458791-9d42e3c7e117?auto=format&fit=crop&w=900&q=70" alt="国精99区工程师核查产品质量追溯系统中的批次记录">
+        <div class="card-body">
+          <span class="tag">质量追溯</span>
+          <h3>批层级质量追溯体系搭建</h3>
+          <p>为一家结构件企业建立从原料批次、工序参数到终检数据的关联链路。出现客诉时可快速回溯到具体机台与班次，质量问题定位效率提升约 70%，客户审核一次性通过。</p>
+          <div class="actions">
+            <button class="btn like" type="button" data-count="44">赞 <span class="num">44</span></button>
+            <button class="btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-cat="精密制造">
+        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=70" alt="国精99区精密制造现场的薄壁零件与检测工装">
+        <div class="card-body">
+          <span class="tag">精密制造</span>
+          <h3>薄壁结构件变形控制工艺攻关</h3>
+          <p>结合有限元评估与装夹方案优化，国精99区为薄壁件制定分段加工与去应力流程，将平面度波动控制在设定公差带内，帮助客户稳定承接高精度订单。</p>
+          <div class="actions">
+            <button class="btn like" type="button" data-count="19">赞 <span class="num">19</span></button>
+            <button class="btn save" type="button">收藏</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="insight">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Insight</span>
+      <h2>产业观察：精密制造与数字智造的新动向</h2>
+      <p>国精99区持续跟踪制造业升级趋势，从工艺标准、人才结构到数据治理，梳理对产线一线真正有用的观察与判断。</p>
+    </div>
+    <div class="feature">
+      <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=70" alt="国精99区产业观察专题：数字智造中的车间管理与工艺协同">
+      <div class="feature-body">
+        <span class="tag">深度专题</span>
+        <h3>工艺数据不流动，数字智造就只剩屏幕</h3>
+        <p>许多工厂已经买齐了采集网关和看板软件，却仍然在靠班组长的经验判断节拍。国精99区在走访中反复遇到同一个问题：参数记录在设备里，经验留在人脑里，二者没有交集。真正的数字智造，需要把工艺参数、质量结果与异常处置写进同一条数据链路，让每一次调整都能被追溯、被复用。</p>
+        <p>我们的建议是先从一条关键工序做起：明确采集字段、约定判定阈值、固定复盘节奏。当这条工序的参数与良率形成稳定关联后，再把方法复制到相邻工序。比起一次性铺开，这种小步推进的方式更容易在半年内看到实际收益。</p>
+        <div class="metrics">
+          <div><b>3 类</b><small>核心采集字段</small></div>
+          <div><b>90 天</b><small>单工序见效周期</small></div>
+          <div><b>2 轮</b><small>季度工艺复盘</small></div>
+        </div>
+        <div class="actions">
+          <button class="btn like" type="button" data-count="52">赞 <span class="num">52</span></button>
+          <button class="btn save" type="button">收藏</button>
+          <button class="btn ghost" id="shareBtn" type="button">分享</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="standard" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Standard</span>
+      <h2>国精99区标准体系：让精密制造可以复制</h2>
+      <p>工艺标准不是厚厚的文档，而是现场能看懂、能执行、能检查的规则。国精99区将标准体系拆解为三个层次，分别对应设计端、执行端与验证端。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card"><div class="card-body">
+        <span class="tag">设计端</span>
+        <h3>工艺评审与参数基线</h3>
+        <p>在投产前确认公差链、装夹方式与关键参数范围，形成参数基线表。国精99区的评审清单覆盖材料特性、设备能力与检测手段，避免把问题留到批量生产阶段。</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <span class="tag">执行端</span>
+        <h3>作业指引与点检机制</h3>
+        <p>把关键动作写成图文指引，配合首件、巡检与设备点检表。一线员工按步骤执行，班组按周期确认，让精密制造工艺在现场保持一致。</p>
+      </div></div>
+      <div class="card"><div class="card-body">
+        <span class="tag">验证端</span>
+        <h3>数据复盘与偏差纠正</h3>
+        <p>以周为单位汇总不良类型与参数偏差，找出重复发生的问题并固化纠正措施。国精99区建议每次复盘只聚焦一到两个关键项，确保措施真正落地。</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2>关于国精99区与数字智造的常见问题</h2>
+    </div>
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button">国精99区主要服务哪些类型的制造企业？</button>
+        <div class="faq-a">国精99区服务的对象包括精密零件加工、结构件制造、装备配套等企业，尤其适合正在推进数字智造、希望稳定工艺质量的中小型制造工厂。合作方式可以是单点工艺诊断，也可以是覆盖产线的整体升级。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">做数字智造升级一定要更换设备吗？</button>
+        <div class="faq-a">不一定。国精99区会先评估现有设备的接口能力与数据可得性，优先通过加装传感与采集模块完成联网，多数项目在不大规模更换设备的前提下即可获得有效数据支撑。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">工艺标准体系建设需要多长时间？</button>
+        <div class="faq-a">通常以一条关键工序为起点，6 到 12 周可形成可执行的标准文件与点检机制。国精99区建议先小范围试点，验证效果后再逐步扩展，避免一次性铺开导致执行走样。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">精密制造过程中的质量追溯能做到什么颗粒度？</button>
+        <div class="faq-a">在设备与检测数据完整接入的情况下，国精99区可支持追溯到机台、班次、批次与关键工序参数。对于尚未联网的环节，也会通过扫码与记录表建立人工可查的过渡方案。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">如何开始与国精99区的合作？</button>
+        <div class="faq-a">可以先提交产线基本信息与当前主要痛点，国精99区会安排工艺顾问进行一次远程沟通，必要时再到现场做工艺诊断，双方确认目标与范围后进入实施阶段。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>国精99区</h4>
+        <p style="font-size:.9rem;">国精99区是聚焦精密制造与数字智造工艺的产业品牌，以工艺标准、数据与现场协同为核心，帮助制造企业实现稳定、可复制的生产能力。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌简介</a></li>
+          <li><a href="#capability">工艺能力</a></li>
+          <li><a href="#cases">项目案例</a></li>
+          <li><a href="#insight">产业观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li><a href="#standard">精密制造标准</a></li>
+          <li><a href="#standard">智能工厂升级</a></li>
+          <li><a href="#standard">质量追溯体系</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li>合作咨询：contact@guojing99qu.example</li>
+          <li>工艺顾问热线：400-000-9900</li>
+          <li>工作日 9:00 - 18:00</li>
+          <li>地址：华东智造产业园区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国精99区 · 精密制造与数字智造工艺中心</span>
+      <span>内容仅供工艺参考，具体项目以实际评估为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 搜索过滤
+  var qInput = document.getElementById('q');
+  var qBtn = document.getElementById('qBtn');
+  var capGrid = document.getElementById('capGrid');
+  var noResult = document.getElementById('noResult');
+  function doSearch(){
+    var kw = qInput.value.trim().toLowerCase();
+    var cards = capGrid.querySelectorAll('.card');
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = (card.textContent + ' ' + (card.getAttribute('data-tags')||'')).toLowerCase();
+      var match = !kw || text.indexOf(kw) > -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    if(kw){
+      document.getElementById('capability').scrollIntoView({behavior:'smooth'});
+      showToast(visible ? '找到 ' + visible + ' 条与“' + qInput.value.trim() + '”相关的内容' : '未找到相关内容');
+    }
+  }
+  qBtn.addEventListener('click', doSearch);
+  qInput.addEventListener('keydown', function(e){ if(e.key === 'Enter') doSearch(); });
+
+  // 案例标签筛选
+  var filters = document.getElementById('caseFilters');
+  var cases = document.getElementById('caseList');
+  filters.addEventListener('click', function(e){
+    var chip = e.target.closest('.chip');
+    if(!chip) return;
+    filters.querySelectorAll('.chip').forEach(function(c){ c.classList.remove('is-active'); });
+    chip.classList.add('is-active');
+    var f = chip.getAttribute('data-filter');
+    cases.querySelectorAll('.card').forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      card.style.display = (f === 'all' || cat === f) ? '' : 'none';
+    });
+    showToast('已筛选：' + chip.textContent);
+  });
+
+  // 点赞
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like');
+    if(!like) return;
+    var num = like.querySelector('.num');
+    var active = like.classList.toggle('is-active');
+    var base = parseInt(like.getAttribute('data-count'), 10);
+    num.textContent = active ? base + 1 : base;
+    showToast(active ? '感谢点赞' : '已取消点赞');
+  });
+
+  // 收藏
+  document.addEventListener('click', function(e){
+    var save = e.target.closest('.save');
+    if(!save) return;
+    var active = save.classList.toggle('is-active');
+    save.textContent = active ? '已收藏' : '收藏';
+    showToast(active ? '已加入收藏夹' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      document.execCommand('copy'); document.body.removeChild(t);
+      showToast('页面链接已复制');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('分享链接：' + window.location.href);
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    item.classList.toggle('open');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 导航当前项高亮
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = nav.querySelectorAll('a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = '';
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  });
+})();
+</script>
+</body>
+</html>
